@@ -1,0 +1,30 @@
+.parent-container {
+  height: 100vh;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+.parent-container p b {
+  color: #31a499;
+}
+
+.parent-container p {
+  font-size: 30px;
+}
+
+.parent-container h1 {
+  color: black;
+  font-size: 30px;
+  border-bottom: 2px dashed black;
+  width: max-content;
+}
+
+.brand-container {
+  border-left: 5px solid black;
+  padding-left: 20px;
+}
+
+.parent-container .row {
+  border: 10px solid black;
+  transform: rotate(12deg);
+}
